@@ -1,9 +1,9 @@
 <p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+  <img height="250" src="https://github.com/san-francisco-data/.github/blob/main/assets/logo.svg" />
 </p>
 
 <p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/san-francisco-data/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
 </p>
 
 # housing-data
@@ -22,7 +22,7 @@ pgpm install @sf-bot/rag-core @sf-bot/rag-functions @sf-bot/rag-indexes
 
 ## Developing
 
-This module was generated with `pgpm init` using the [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) templates. For a complete guide on creating and testing database modules, see [Creating Your First Module](https://constructive.io/learn/modular-postgres/creating-first-module).
+This module was generated with `pgpm init` using the [sf-boilerplates](https://github.com/san-francisco-data/sf-boilerplates) templates. For a complete guide on creating and testing database modules, see [Creating Your First Module](https://constructive.io/learn/modular-postgres/creating-first-module).
 
 ```sh
 # Install npm dependencies

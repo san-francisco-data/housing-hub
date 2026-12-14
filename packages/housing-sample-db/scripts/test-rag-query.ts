@@ -22,7 +22,7 @@ import {
 } from '@sf-ai/rag-loader';
 
 const HOUSING_BASE_URL =
-  'https://raw.githubusercontent.com/city-of-san-francisco/housing-hub/main/packages/housing-sample-db';
+  'https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db';
 
 interface QueryOptions {
   limit: number;

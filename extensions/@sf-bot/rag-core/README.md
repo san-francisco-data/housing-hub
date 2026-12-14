@@ -1,16 +1,16 @@
 <p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+  <img height="250" src="https://github.com/san-francisco-data/.github/blob/main/assets/logo.svg" />
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" />
+  <a href="https://github.com/san-francisco-data/sf-rag-utils/actions/workflows/ci.yml">
+    <img height="20" src="https://github.com/san-francisco-data/sf-rag-utils/actions/workflows/ci.yml/badge.svg" />
   </a>
-  <a href="https://github.com/city-of-san-francisco/license">
+  <a href="https://github.com/san-francisco-data/license">
     <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
   </a>
   <a href="https://www.npmjs.com/package/@sf-bot/rag-core">
-    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-core%2Fpackage.json"/>
+    <img height="20" src="https://img.shields.io/github/package-json/v/san-francisco-data/sf-rag-utils?filename=packages%2Frag-core%2Fpackage.json"/>
   </a>
 </p>
 
@@ -66,4 +66,4 @@ pgpm deploy @sf-bot/rag-core
 
 ## License
 
-[SF License](https://github.com/city-of-san-francisco/license)
+[SF License](https://github.com/san-francisco-data/license)

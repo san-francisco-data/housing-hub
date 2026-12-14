@@ -12,7 +12,7 @@
  * import { RAGLoader } from '@city-of-san-francisco/housing-sample-db';
  *
  * const loader = new RAGLoader({
- *   baseUrl: 'https://raw.githubusercontent.com/city-of-san-francisco/housing-hub/main/packages/housing-sample-db'
+ *   baseUrl: 'https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db'
  * });
  *
  * // Search for eviction-related content
@@ -56,7 +56,7 @@ export const SCHEMA_VERSION = '2.0.0';
  * Get the raw GitHub URL for a file in this database
  */
 export function getRawUrl(path: string): string {
-  const baseUrl = 'https://raw.githubusercontent.com/city-of-san-francisco/housing-sample-db/main';
+  const baseUrl = 'https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db';
   return `${baseUrl}/${path}`;
 }
 

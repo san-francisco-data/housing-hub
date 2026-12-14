@@ -5,7 +5,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/housing-data-hub"
+    "url": "https://github.com/san-francisco-data/housing-hub"
   },
   "license": "SF",
   "publishConfig": {
