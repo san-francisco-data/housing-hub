@@ -11,7 +11,7 @@
   "registry": "https://registry.npmjs.org",
   "command": {
     "create": {
-      "homepage": "https://github.com/city-of-san-francisco/housing-data-hub",
+      "homepage": "https://github.com/san-francisco-data/housing-hub",
       "license": "SF",
       "access": "restricted"
     },

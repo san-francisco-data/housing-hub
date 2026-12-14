@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "housing-data",
-  "homepage": "https://github.com/city-of-san-francisco/housing-data-hub",
+  "homepage": "https://github.com/san-francisco-data/housing-hub",
   "license": "SF",
   "publishConfig": {
     "access": "public",
@@ -11,10 +11,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/housing-data-hub"
+    "url": "https://github.com/san-francisco-data/housing-hub"
   },
   "bugs": {
-    "url": "https://github.com/city-of-san-francisco/housing-data-hub/issues"
+    "url": "https://github.com/san-francisco-data/housing-hub/issues"
   },
   "files": [
     "deploy",

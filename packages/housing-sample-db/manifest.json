@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "repo_id": "housing-sample-db",
-  "org": "city-of-san-francisco",
+  "org": "san-francisco-data",
   "namespace": "sf://housing",
   "topic": {
     "name": "SF Housing Data",
@@ -38,6 +38,6 @@
   },
   "lazyLoad": {
     "enabled": true,
-    "baseUrl": "https://raw.githubusercontent.com/city-of-san-francisco/housing-hub/main/packages/housing-sample-db"
+    "baseUrl": "https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db"
   }
 }

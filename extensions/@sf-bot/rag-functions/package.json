@@ -3,17 +3,17 @@
   "version": "0.0.5",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "RAG functions for import, export, and vector search",
-  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "homepage": "https://github.com/san-francisco-data/sf-rag-utils",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+    "url": "https://github.com/san-francisco-data/sf-rag-utils"
   },
   "bugs": {
-    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+    "url": "https://github.com/san-francisco-data/sf-rag-utils/issues"
   },
   "files": [
     "deploy",

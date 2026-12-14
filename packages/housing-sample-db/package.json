@@ -7,13 +7,13 @@
   "main": "index.js",
   "module": "esm/index.js",
   "types": "index.d.ts",
-  "homepage": "https://github.com/city-of-san-francisco/housing-hub",
+  "homepage": "https://github.com/san-francisco-data/housing-hub",
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/housing-hub"
+    "url": "https://github.com/san-francisco-data/housing-hub"
   },
   "bugs": {
-    "url": "https://github.com/city-of-san-francisco/housing-hub/issues"
+    "url": "https://github.com/san-francisco-data/housing-hub/issues"
   },
   "publishConfig": {
     "access": "public",
@@ -84,7 +84,7 @@
     "tier2": false,
     "lazyLoad": {
       "enabled": true,
-      "baseUrl": "https://raw.githubusercontent.com/city-of-san-francisco/housing-hub/main/packages/housing-sample-db"
+      "baseUrl": "https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db"
     }
   }
 }

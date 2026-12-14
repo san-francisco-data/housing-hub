@@ -1,9 +1,9 @@
 <p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+  <img height="250" src="https://github.com/san-francisco-data/.github/blob/main/assets/logo.svg" />
 </p>
 
 <p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/san-francisco-data/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
 </p>
 
 # housing-data-hub
@@ -12,7 +12,7 @@ A civic technology application from San Francisco Data.
 
 ## Getting Started
 
-This workspace was generated with `pgpm init workspace` using the [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) templates. For a complete guide on developing with pgpm workspaces, see [Workspaces: Organize Postgres](https://constructive.io/learn/modular-postgres/workspaces-organize-postgres).
+This workspace was generated with `pgpm init workspace` using the [sf-boilerplates](https://github.com/san-francisco-data/sf-boilerplates) templates. For a complete guide on developing with pgpm workspaces, see [Workspaces: Organize Postgres](https://constructive.io/learn/modular-postgres/workspaces-organize-postgres).
 
 ### Quick Start
 

@@ -28,7 +28,7 @@ This database supports **two deployment modes**:
 
 ### Mode 2: PostgreSQL (pgpm)
 
-Compatible with [@sf-bot/rag-core](https://github.com/city-of-san-francisco/sf-rag-utils) for server-side RAG:
+Compatible with [@sf-bot/rag-core](https://github.com/san-francisco-data/sf-rag-utils) for server-side RAG:
 
 ```bash
 # Install rag-core first
@@ -108,7 +108,7 @@ if (shouldRoute('How do I report a building code violation?')) {
 ```javascript
 // Fetch shards directly from GitHub
 const response = await fetch(
-  'https://raw.githubusercontent.com/city-of-san-francisco/housing-sample-db/main/shards/eviction.json'
+  'https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db/shards/eviction.json'
 );
 const shard = await response.json();
 ```
@@ -158,13 +158,13 @@ housing-sample-db/
 ### With sf-boilerplates
 
 ```bash
-pgpm init workspace --repo city-of-san-francisco/sf-boilerplates
+pgpm init workspace --repo san-francisco-data/sf-boilerplates
 pnpm add @city-of-san-francisco/housing-sample-db
 ```
 
 ### With sf-docs-embeddings
 
-This package is compatible with the same schema as [@san-francisco/sf-docs-embeddings](https://github.com/city-of-san-francisco/sf-rag-utils/tree/main/packages/sf-docs-embeddings). Both use:
+This package is compatible with the same schema as [@san-francisco/sf-docs-embeddings](https://github.com/san-francisco-data/sf-rag-utils/tree/main/packages/sf-docs-embeddings). Both use:
 
 - `@sf-bot/rag-core` for the base schema
 - Same collection/document/chunk structure
@@ -207,4 +207,4 @@ SF License - See [LICENSE](LICENSE)
 
 ## Contributing
 
-See [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) for contribution guidelines.
+See [sf-boilerplates](https://github.com/san-francisco-data/sf-boilerplates) for contribution guidelines.
