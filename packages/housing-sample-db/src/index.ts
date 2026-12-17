@@ -4,12 +4,12 @@
  * A modular database component containing San Francisco housing data
  * for RAG (Retrieval-Augmented Generation) applications.
  *
- * @module @city-of-san-francisco/housing-sample-db
+ * @module housing-sample-db
  *
  * @example
  * ```ts
  * // Import the loader for lazy loading
- * import { RAGLoader } from '@city-of-san-francisco/housing-sample-db';
+ * import { RAGLoader } from 'housing-sample-db';
  *
  * const loader = new RAGLoader({
  *   baseUrl: 'https://raw.githubusercontent.com/san-francisco-data/housing-hub/main/packages/housing-sample-db'

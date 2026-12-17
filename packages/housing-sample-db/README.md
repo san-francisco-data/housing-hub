@@ -35,7 +35,7 @@ Compatible with [@sf-bot/rag-core](https://github.com/san-francisco-data/sf-rag-
 pgpm deploy @sf-bot/rag-core
 
 # Then install housing data
-pgpm deploy @city-of-san-francisco/housing-sample-db
+pgpm deploy housing-sample-db
 ```
 
 ## Installation
@@ -43,14 +43,14 @@ pgpm deploy @city-of-san-francisco/housing-sample-db
 ### npm (for JavaScript/TypeScript)
 
 ```bash
-npm install @city-of-san-francisco/housing-sample-db
+npm install housing-sample-db
 ```
 
 ### pgpm (for PostgreSQL)
 
 ```bash
-pgpm install @city-of-san-francisco/housing-sample-db
-pgpm deploy @city-of-san-francisco/housing-sample-db
+pgpm install housing-sample-db
+pgpm deploy housing-sample-db
 ```
 
 ## Usage
@@ -58,7 +58,7 @@ pgpm deploy @city-of-san-francisco/housing-sample-db
 ### Browser/Mobile: Lazy Loading
 
 ```javascript
-import { HousingRAGLoader } from '@city-of-san-francisco/housing-sample-db';
+import { HousingRAGLoader } from 'housing-sample-db';
 
 const loader = new HousingRAGLoader();
 
@@ -95,8 +95,8 @@ SELECT rag.load_housing_chunks_from_json(
 ### Direct Import (for bundlers)
 
 ```javascript
-import { manifest, signature, urls } from '@city-of-san-francisco/housing-sample-db';
-import { shouldRoute } from '@city-of-san-francisco/housing-sample-db';
+import { manifest, signature, urls } from 'housing-sample-db';
+import { shouldRoute } from 'housing-sample-db';
 
 if (shouldRoute('How do I report a building code violation?')) {
   // Use this database
@@ -159,7 +159,7 @@ housing-sample-db/
 
 ```bash
 pgpm init workspace --repo san-francisco-data/sf-boilerplates
-pnpm add @city-of-san-francisco/housing-sample-db
+pnpm add housing-sample-db
 ```
 
 ### With sf-docs-embeddings
